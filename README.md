@@ -1,1 +1,1 @@
-# electronic_displayboard_client
+# login_digital_signage_client
