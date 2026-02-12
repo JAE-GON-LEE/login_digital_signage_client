@@ -136,6 +136,14 @@ watchEffect(() => {
   justify-content: center;
 }
 
+.reference-left a {
+  text-decoration: none;
+}
+
+.reference-left a span {
+  color: #fff;
+}
+
 .eyebrow {
   font-size: 13px;
   letter-spacing: 2px;

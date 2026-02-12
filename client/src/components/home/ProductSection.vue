@@ -101,6 +101,12 @@ onMounted(() => {
   padding: 180px 0;
 }
 
+.conAll {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
 .product-header {
   text-align: center;
   margin-bottom: 120px;
@@ -116,6 +122,7 @@ onMounted(() => {
   display: flex;
   flex-direction: column;
   gap: 160px;
+  max-width: 1440px;
 }
 
 /* ITEM */
@@ -124,11 +131,20 @@ onMounted(() => {
   grid-template-columns: 1.2fr 1fr;
   align-items: center;
   gap: 80px;
-  opacity: 0;
+  color: #fff;
   transform: translateY(60px);
   transition:
     opacity 0.8s ease,
     transform 0.8s ease;
+}
+
+.product-item a {
+  text-decoration: none;
+}
+
+.product-item a span {
+  color: #fff;
+  text-decoration: none;
 }
 
 .product-item.active {
